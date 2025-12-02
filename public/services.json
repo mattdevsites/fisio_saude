@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Reabilitação Ortopédica",
+    "shortDescription": "Tratamento especializado para lesões músculo-esqueléticas e recuperação funcional completa.",
+    "fullDescription": "A reabilitação ortopédica é voltada para o tratamento de lesões nos ossos, músculos, ligamentos e articulações. Utilizamos técnicas avançadas de fisioterapia para acelerar a recuperação e restaurar a função completa do paciente.",
+    "benefits": [
+      "Redução da dor e inflamação",
+      "Recuperação mais rápida de lesões",
+      "Prevenção de recidivas",
+      "Melhora da mobilidade articular",
+      "Fortalecimento muscular progressivo"
+    ],
+    "duration": "Sessões de 50 minutos, 2-3x por semana",
+    "icon": "bone",
+    "image": "orthopedic"
+  },
+  {
+    "id": 2,
+    "name": "Reabilitação Esportiva",
+    "shortDescription": "Retorno seguro ao esporte após lesões, com foco em performance e prevenção.",
+    "fullDescription": "Protocolo especializado para atletas e praticantes de atividade física que sofreram lesões. Focamos na recuperação funcional específica do esporte praticado, garantindo retorno seguro às atividades.",
+    "benefits": [
+      "Retorno mais rápido ao esporte",
+      "Recuperação específica para cada modalidade",
+      "Melhora de performance",
+      "Prevenção de novas lesões",
+      "Avaliação biomecânica do movimento"
+    ],
+    "duration": "Sessões de 60 minutos, 3-4x por semana",
+    "icon": "trophy",
+    "image": "sports"
+  },
+  {
+    "id": 3,
+    "name": "Fisioterapia Pós-Operatória",
+    "shortDescription": "Recuperação acelerada e segura após cirurgias ortopédicas e procedimentos.",
+    "fullDescription": "Acompanhamento fisioterapêutico completo no pós-operatório de cirurgias ortopédicas. Seguimos protocolos específicos respeitando as fases de cicatrização e progressão funcional.",
+    "benefits": [
+      "Controle de edema e dor pós-cirúrgica",
+      "Recuperação da amplitude de movimento",
+      "Ganho de força progressivo",
+      "Retorno funcional seguro",
+      "Monitoramento constante da evolução"
+    ],
+    "duration": "Sessões de 50 minutos, frequência conforme protocolo médico",
+    "icon": "heart-pulse",
+    "image": "postsurgery"
+  },
+  {
+    "id": 4,
+    "name": "Liberação Miofascial",
+    "shortDescription": "Técnica manual especializada para alívio de tensões musculares e dor crônica.",
+    "fullDescription": "Terapia manual que trabalha a fáscia muscular para liberar tensões, melhorar a circulação e promover relaxamento profundo. Indicada para dores crônicas e tensões musculares.",
+    "benefits": [
+      "Alívio imediato de tensões musculares",
+      "Melhora da flexibilidade",
+      "Redução de dores crônicas",
+      "Melhora da circulação local",
+      "Relaxamento profundo"
+    ],
+    "duration": "Sessões de 45 minutos, 1-2x por semana",
+    "icon": "hand",
+    "image": "myofascial"
+  },
+  {
+    "id": 5,
+    "name": "Pilates Clínico",
+    "shortDescription": "Método de exercícios terapêuticos para fortalecimento, equilíbrio e postura.",
+    "fullDescription": "Pilates adaptado com foco terapêutico, utilizando exercícios de baixo impacto para fortalecimento do core, correção postural e melhora do equilíbrio. Ideal para prevenção e tratamento de dores.",
+    "benefits": [
+      "Fortalecimento do core",
+      "Melhora da postura corporal",
+      "Aumento da flexibilidade",
+      "Correção de desequilíbrios musculares",
+      "Prevenção de lesões"
+    ],
+    "duration": "Sessões de 55 minutos, 2-3x por semana",
+    "icon": "activity",
+    "image": "pilates"
+  },
+  {
+    "id": 6,
+    "name": "Avaliação Funcional",
+    "shortDescription": "Análise completa do movimento e função para diagnóstico preciso e tratamento eficaz.",
+    "fullDescription": "Avaliação detalhada da biomecânica, força muscular, amplitude de movimento e funcionalidade. Utilizamos testes específicos para identificar disfunções e planejar o tratamento mais adequado.",
+    "benefits": [
+      "Diagnóstico preciso de disfunções",
+      "Identificação de fatores de risco",
+      "Planejamento individualizado de tratamento",
+      "Estabelecimento de metas realistas",
+      "Base para acompanhamento da evolução"
+    ],
+    "duration": "Sessão única de 60 minutos",
+    "icon": "clipboard-list",
+    "image": "assessment"
+  }
+]
